@@ -4,6 +4,8 @@
 
 **Publication figures and coding audits for meta-analytic correlation matrices.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25143174.svg)](https://doi.org/10.5281/zenodo.25143174)
+
 </div>
 
 Meta-analytic structural equation modeling (MASEM) starts from a stack of correlation
@@ -107,3 +109,11 @@ Plot functions use a local style context, so they never change your global matpl
 ## License
 
 MIT
+
+## Citation
+
+If you use masemviz, please cite the version you used. For v0.1.0:
+
+> Ozkan, F. (2026). *masemviz: Visualization and coding audit tools for meta-analytic structural equation modeling* (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25143175
+
+The concept DOI [10.5281/zenodo.25143174](https://doi.org/10.5281/zenodo.25143174) always resolves to the latest version.
