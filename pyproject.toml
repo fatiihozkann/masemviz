@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "masemviz"
+version = "0.1.0"
+description = "Publication figures and coding audits for meta-analytic correlation matrices (MASEM)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Fatih Ozkan"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scipy>=1.10", "matplotlib>=3.7"]
+keywords = ["meta-analysis", "MASEM", "forest plot", "orchard plot", "funnel plot", "psychology"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Visualization",
+  "Intended Audience :: Science/Research",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
