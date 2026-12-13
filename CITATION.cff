@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use masemviz, please cite it as below."
+title: "masemviz: Visualization and coding audit tools for meta-analytic structural equation modeling"
+type: software
+authors:
+  - family-names: Ozkan
+    given-names: Fatih
+version: 0.1.0
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/fatiihozkann/masemviz"
+keywords:
+  - meta-analysis
+  - MASEM
+  - coding audit
+  - psychology
