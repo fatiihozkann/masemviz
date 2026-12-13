@@ -69,7 +69,7 @@ each cell, and cells with no data are hatched.
 ## Install
 
 ```bash
-pip install git+https://github.com/<your-username>/masemviz
+pip install git+https://github.com/fatiihozkann/masemviz
 ```
 
 ## Gallery from scratch
